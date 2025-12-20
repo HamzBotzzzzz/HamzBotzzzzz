@@ -4,8 +4,8 @@
 
 # Ilham
 
-Backend-focused developer.  
-Builds systems, not demos.
+Builds systems.  
+From idea to interaction.
 
 ---
 
