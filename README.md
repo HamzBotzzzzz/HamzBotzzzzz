@@ -24,11 +24,11 @@ Builds APIs, automation tools, and lightweight systems.
 ---
 
 ### 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=HamzBotzzzzzz&show_icons=true&hide_title=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=HamzBotzzzzz&show_icons=true&hide_title=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HamzBotzzzzzz&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=HamzBotzzzzz&layout=compact)
 
 ---
 
 ### 📫 Contact
-- GitHub: https://github.com/HamzBotzzzzzz 
+- GitHub: https://github.com/HamzBotzzzzz
