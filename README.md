@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://telegra.ph/file/0abd32dbec1a35d88b40f.jpg" width="420" style="opacity:0.9">
+  <img src="https://files.catbox.moe/ly4oys.jpg" width="420" style="opacity:0.9">
 </p>
 
 # Ilham
