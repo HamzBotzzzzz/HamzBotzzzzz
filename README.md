@@ -1,61 +1,41 @@
 <p align="center">
-  <img src="https://files.catbox.moe/ly4oys.jpg" width="420" style="opacity:0.9">
+  <img src="https://files.catbox.moe/ly4oys.jpg" width="420" style="border-radius: 10px; opacity: 0.9">
 </p>
 
-# Ilham
-
-Builds systems.  
-From idea to interaction.
+# Ilham | Systems Architect
+**Stripping complexity, delivering execution.**
 
 ---
 
-## Identity
-BloodSpike — backend & API branding  
-zxynn — bot logic, automation, handler layer  
+## 🛠 Identity & Ecosystem
+- **BloodSpike** — High-performance Backend & API Architecture.
+- **zxynn** — Advanced bot logic, event-driven automation, and handler layers.
 
-No frontend hype.  
-No framework worship.  
-Just execution.
+> **Philosophy:** No frontend hype. No framework worship. Just raw execution. If it’s slow, rewrite it. If it’s unclear, delete it.
 
 ---
 
-## Core Focus
-- Node.js backend & REST architecture
-- WhatsApp bot internals (session, event, state)
-- API tooling, automation, scraping logic
-- Lightweight docs frontend (fast, readable, disposable)
+## 🎯 Core Expertise
+* **Node.js Runtime:** Deep dive into REST architecture and microservices.
+* **WhatsApp Internals:** Session management, state persistence, and event-driven logic.
+* **API Tooling:** Custom scraping engines and automation workflows.
+* **Lightweight UX:** Fast, disposable, and documentation-focused interfaces.
 
 ---
 
-## Active Builds
-**BloodSpike API**
-- Modular endpoint system
-- Clean routing & handler separation
-- Built to scale, not to impress
+## 🏗 Active Projects
+### 🩸 BloodSpike API
+Modular endpoint system with clean routing and strict handler separation. Built to scale, not to impress.
 
-**zxynn bot system**
-- Session-aware WhatsApp bot
-- Command + automation hybrid
-- Designed for long-running logic, not spam scripts
+### 🤖 zxynn Bot System
+Session-aware WhatsApp engine. A hybrid of command-based and autonomous logic, designed for long-running stability.
 
-**System layer**
-- Rate limit without bloated middleware
-- Lightweight metrics
-- Stateless where possible, stateful when needed
+### ⚡ System Layer
+Custom rate-limiting (minus the middleware bloat), lightweight metrics, and stateless-first architecture.
 
 ---
 
-## Philosophy
-If it needs a framework, question it  
-If it’s slow, rewrite it  
-If it’s unclear, delete it  
-
-Readable code beats clever code  
-Working systems beat viral repos  
-
----
-
-## Signals
+## 📊 Analytics
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=HamzBotzzzzz&show_icons=true&hide_title=true&theme=tokyonight" height="150">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzBotzzzzz&layout=compact&theme=tokyonight" height="150">
@@ -63,9 +43,8 @@ Working systems beat viral repos
 
 ---
 
-## Reach
-GitHub → https://github.com/HamzBotzzzzz
+## 🌐 Connectivity
+- **GitHub:** [HamzBotzzzzz](https://github.com/HamzBotzzzzz)
+- **Status:** `Turu` (Internal Maintenance Mode)
 
----
-
-<sub>BloodSpike × zxynn — backend first, noise last.</sub>
+<sub>BloodSpike × zxynn — Backend first, noise last.</sub>
