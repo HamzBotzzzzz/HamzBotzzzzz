@@ -1,50 +1,52 @@
 <p align="center">
-  <img src="https://files.catbox.moe/ly4oys.jpg" width="420" style="border-radius: 10px; opacity: 0.9">
-</p>
+  <img src="https://files.catbox.moe/ly4oys.jpg" width="420">
+</p>Ilham Hidayat
 
-# Ilham | Systems Architect
-**Stripping complexity, delivering execution.**
+Building things, breaking things, figuring things out.
 
----
-
-## 🛠 Identity & Ecosystem
-- **BloodSpike** — High-performance Backend & API Architecture.
-- **zxynn** — Advanced bot logic, event-driven automation, and handler layers.
-
-> **Philosophy:** No frontend hype. No framework worship. Just raw execution. If it’s slow, rewrite it. If it’s unclear, delete it.
+Mostly working with JavaScript, APIs, automation, and Android tools.
 
 ---
 
-## 🎯 Core Expertise
-* **Node.js Runtime:** Deep dive into REST architecture and microservices.
-* **WhatsApp Internals:** Session management, state persistence, and event-driven logic.
-* **API Tooling:** Custom scraping engines and automation workflows.
-* **Lightweight UX:** Fast, disposable, and documentation-focused interfaces.
+About
 
----
+I'm a developer who enjoys working behind the scenes — building systems, connecting services, and figuring out how things work.
 
-## 🏗 Active Projects
-### 🩸 BloodSpike API
-Modular endpoint system with clean routing and strict handler separation. Built to scale, not to impress.
+Most of my projects start with a simple idea and grow from there. I prefer keeping things lightweight, understandable, and actually useful.
 
-### 🤖 zxynn Bot System
-Session-aware WhatsApp engine. A hybrid of command-based and autonomous logic, designed for long-running stability.
+Projects
 
-### ⚡ System Layer
-Custom rate-limiting (minus the middleware bloat), lightweight metrics, and stateless-first architecture.
+BloodSpike
 
----
+«API collection and backend utilities.»
 
-## 📊 Analytics
+zxynn
+
+«WhatsApp bot, automation, and custom event handlers.»
+
+Floating Browser
+
+«A lightweight Android floating browser, built to make multitasking easier.»
+
+Photobooth Studio
+
+«A web-based photobooth with custom frames and image processing.»
+
+Tech Stack
+
+"JavaScript" "Node.js" "HTML" "CSS" "Android" "Termux" "Git"
+
+GitHub Activity
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=HamzBotzzzzz&show_icons=true&hide_title=true&theme=tokyonight" height="150">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzBotzzzzz&layout=compact&theme=tokyonight" height="150">
-</p>
+</p>---
 
----
+Find me
 
-## 🌐 Connectivity
-- **GitHub:** [HamzBotzzzzz](https://github.com/HamzBotzzzzz)
-- **Status:** `Turu` (Internal Maintenance Mode)
+- GitHub: "@HamzBotzzzzz"(https://github.com/HamzBotzzzzz)
 
-<sub>BloodSpike × zxynn — Backend first, noise last.</sub>
+- Instagram: "@Hamzz_jr" (https://instagram.com/@hamzz_jr)
+
+<sub>Still building. Still learning. Usually debugging something.</sub>
