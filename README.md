@@ -39,8 +39,8 @@ Most of my projects start with a simple idea and grow from there. I prefer keepi
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HamzBotzzzzz&show_icons=true&hide_title=true&theme=tokyonight" height="150" alt="GitHub Stats">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzBotzzzzz&layout=compact&theme=tokyonight" height="150" alt="Top Languages">
+  <img src="https://github-stats-extended.vercel.app/api?username=HamzBotzzzzz&show_icons=true&hide_title=true&theme=tokyonight" height="150" alt="GitHub Stats">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HamzBotzzzzz&layout=compact&theme=tokyonight" height="150" alt="Top Languages">
 </p>
 
 ---
